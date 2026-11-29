@@ -30,7 +30,7 @@ peter = {
 
 ## Currently
 
-- Building a **chess game** using HTML and Java Script.
+- Building a ** Website** using Django and Python for a restaurant.
 - Hardening and extending a **Django real estate** platform
 - Practising cyber security through CTFs and hands-on labs
 
